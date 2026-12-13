@@ -7,8 +7,9 @@
 int main(void) {
   unsigned long counter = 0;
 
-  signal(SIGINT, SIG_IGN); // ignore the ctrl + c
+  // ignoring signals
 
+  signal(SIGINT, SIG_IGN);  // ignore the ctrl + c
   signal(SIGQUIT, SIG_IGN); // ignore the ctrl + /
   while (1) {
     printf("look I can count to %ld\n", counter);
